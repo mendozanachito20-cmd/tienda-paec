@@ -1,0 +1,23 @@
+# Compilados y artefactos de Maven
+target/
+build/
+dist/
+*.class
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+
+# Editores
+.idea/
+*.iml
+.vscode/
+
+# Archivos temporales de Word y de herramientas
+~$*
+.qoder-office-docx-locks/
+
+# Sistema
+.DS_Store
+Thumbs.db
