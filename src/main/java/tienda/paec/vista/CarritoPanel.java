@@ -163,7 +163,8 @@ public class CarritoPanel extends JPanel {
 
         JPanel info = new JPanel(new java.awt.BorderLayout(10, 0));
         info.setOpaque(false);
-        info.add(new ImagenProducto(item.getProducto().getImagenUrl(), 64, 48), java.awt.BorderLayout.WEST);
+        info.add(new ImagenProducto(item.getProducto().getImagenUrl(),
+                item.getProducto().getNombre(), 64, 48), java.awt.BorderLayout.WEST);
 
         JPanel textos = new JPanel();
         textos.setOpaque(false);
